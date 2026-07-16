@@ -1,90 +1,91 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的GitHub个人博客</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Microsoft Yahei", sans-serif;
-        }
-        body {
-            background-color: #f5f7fa;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        header {
-            text-align: center;
-            margin-bottom: 50px;
-            border-bottom: 1px solid #ddd;
-            padding-bottom: 20px;
-        }
-        h1 {
-            color: #24292f;
-            margin-bottom: 10px;
-        }
-        .desc {
-            color: #666;
-            font-size: 16px;
-        }
-        .article-list {
-            margin-top: 30px;
-        }
-        .article-item {
-            background: #fff;
-            padding: 24px;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-        }
-        .article-item h2 a {
-            color: #0969da;
-            text-decoration: none;
-        }
-        .article-item h2 a:hover {
-            text-decoration: underline;
-        }
-        .time {
-            color: #999;
-            font-size: 14px;
-            margin: 8px 0 12px;
-        }
-        footer {
-            text-align: center;
-            margin-top: 60px;
-            color: #888;
-            font-size: 14px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>玖夜的主页</title>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", sans-serif;
+}
+html,body{
+    height: 100%;
+}
+.wrapper{
+    width: 100%;
+    height: 100vh;
+    background-image: url("./bnd.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.box{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-top: 55vh;
+}
+h1{
+    font-size: 55px;
+    color: #ffffff;
+    text-shadow: 0px 2px 10px rgba(0,0,0,0.5);
+    margin-bottom: 25px;
+}
+.p1{
+    font-size: 28px;
+    color: #fff;
+    opacity: 0.95;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+.p2{
+    font-size: 26px;
+    color: #fff;
+    opacity: 0.9;
+    margin-bottom: 45px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+button{
+    font-size: 22px;
+    color: #00509e;
+    background: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 15px 45px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover{
+    background-color: #eef6ff;
+}
+.copyright{
+    position: absolute;
+    bottom: 45px;
+    color: white;
+    font-size: 17px;
+    opacity: 0.85;
+    z-index: 2;
+}
+</style>
 </head>
 <body>
-    <header>
-        <h1>我的技术博客</h1>
-        <p class="desc">记录学习、代码与生活 | GitHub Pages 搭建</p >
-    </header>
-
-    <div class="article-list">
-        <!-- 文章模板，新增文章复制一块修改 -->
-        <div class="article-item">
-            <h2><a href=" ">第一篇博客：使用GitHub搭建免费博客</a ></h2>
-            <div class="time">发布时间：2026-07-14</div>
-            <p>本文介绍两种GitHub博客搭建方式，Hexo静态博客框架与原生HTML极简博客，无需服务器，完全免费托管在GitHub Pages。</p >
+    <div class="wrapper">
+        <div class="box">
+            <h1>欢迎来到玖夜的世界</h1>
+            <p class="p1">Welcome to my personal website</p >
+            <p class="p2">If you want to know more about me please click</p >
+            <button onclick="location.href='home.html'">点击进入</button>
         </div>
-
-        <div class="article-item">
-            <h2><a href="#">前端基础学习笔记</a ></h2>
-            <div class="time">发布时间：2026-07-10</div>
-            <p>HTML、CSS、JavaScript基础知识点整理，适合入门新手查阅。</p >
-        </div>
+        <div class="copyright">@玖夜</div>
     </div>
-
-    <footer>
-        © 2026 我的个人博客 | Powered by GitHub Pages
-    </footer>
 </body>
 </html>
